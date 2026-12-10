@@ -99,11 +99,17 @@ deadline 11 Dec 2026 19:00 WIB).
   link can view, webViewLink verified via `drive files get`.
 - File id / link: (filled in §8 below).
 
-## 8. Handover values (filled at the end of the run)
+## 8. Handover values
 
-- Repo: https://github.com/Agstp08/btc-ledger-bot
-- Branch: dev — final commit SHA: (see final report)
-- Drive: (see final report)
+- Repo: https://github.com/Agstp08/btc-ledger-bot (public, id 1491124138)
+- Branch: dev — content push commit:
+  `29cde317f30737f0b87966fb640547a27201ba97` (7 files verified via
+  branch + recursive tree; a later commit only updates this
+  TRANSCRIPT.md §8, final dev head is in the parent handover report)
+- Drive bundle: https://drive.google.com/file/d/1luzZOf1uegAE_J0NC_QNcd5-s3zvL5fZ/view?usp=drivesdk
+  (file id `1luzZOf1uegAE_J0NC_QNcd5-s3zvL5fZ`, 18,296 bytes, parent
+  Agen_Muse_Hub `1LnBgcRHHpRkUW8c6pGjexWbYzCekZu32`, Anyone with the
+  link can view, verified via `drive files get`)
 
 ## 9. NOT done (parent's job)
 
